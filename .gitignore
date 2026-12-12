@@ -2,3 +2,5 @@ starter/readdata
 *.o
 *.out
 *.mat
+src/knn
+!knn-personal.mat
